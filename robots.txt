@@ -1,0 +1,8 @@
+# Apply to all search engine bots
+User-agent: *
+Disallow: /admin/
+Disallow: /private/
+Disallow: /api/
+
+# Link to your XML sitemap for better SEO
+Sitemap: https://kirandeepkaursraa.com
